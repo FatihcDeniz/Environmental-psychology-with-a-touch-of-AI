@@ -1,0 +1,2 @@
+target,lr,wd,dp,bs
+valence,0.001,0.01,0.2,256

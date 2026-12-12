@@ -1,0 +1,4 @@
+target,lr,wd,dp,bs
+valence,0.001,0.01,0.2,256
+tense,0.01,0.001,0.4,256
+energetic,0.001,0.01,0.1,32
