@@ -2,7 +2,7 @@
 
 This repository contains the code and materials for the article **"Environmental psychology with a touch of AI: understanding affective responses to indoor environments using machine learning"**.
 
-- **Article:** [TODO: add link]()
+- **Article:** Deniz, F. C., Chamilothori, K., Zhang, L., & de Kort, Y. A. W. (2026). Environmental psychology with a touch of AI: understanding affective responses to indoor environments using machine learning. PsyArXiv. https://doi.org/10.31234/vaaxb
 - **Contact:** f.c.deniz@tue.nl (corresponding author)
 
 ## Getting started
@@ -70,5 +70,5 @@ Helper modules used by the notebooks:
 
 If you use this code, please cite both the article and the IDEAS dataset:
 
-- **Article:** TODO: add citation
+- **Article:** Deniz, F. C., Chamilothori, K., Zhang, L., & de Kort, Y. A. W. (2026). Environmental psychology with a touch of AI: understanding affective responses to indoor environments using machine learning. PsyArXiv. https://doi.org/10.31234/vaaxb
 - **IDEAS dataset:** Deniz, F., de Kort, Y., Zhang, L., & Chamilothori, K. Image Database for Everyday Affective Spaces (IDEAS): an open-access database of high-quality and standardized affective images of indoor environments.
